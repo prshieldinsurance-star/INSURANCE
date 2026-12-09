@@ -1,0 +1,17 @@
+/* Navbar Logo */
+.navbar-brand .fw-thin {
+    color: #B8860B !important;
+    font-weight: 700 !important;
+}
+
+/* Footer Logo */
+.logo-footer .fw-thin {
+    color: #B8860B !important;
+    font-weight: 700 !important;
+}
+
+/* Logo Font Size */
+.navbar-brand .fs-3,
+.logo-footer {
+    font-size: 1.75rem !important;
+}
